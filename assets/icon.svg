@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs><linearGradient id="moon" x2=".35" y2="1"><stop stop-color="#ffd98a"/><stop offset="1" stop-color="#dd9a2c"/></linearGradient></defs>
+<rect width="128" height="128" rx="32" fill="#2b1a0c"/>
+<circle cx="64" cy="52" r="34" fill="url(#moon)"/>
+<path fill="#241304" d="M14 106 64 44l50 62z"/>
+<path fill="none" stroke="#c98a2e" stroke-width="2" d="M14 106 64 44"/>
+</svg>
