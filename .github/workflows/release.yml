@@ -11,7 +11,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Download app.asar
         run: curl -sSL -o app.asar "https://drive.google.com/uc?export=download&id=1Vbv4E1pfSalvLgq6zV4yp_w-O1YjayAc"
