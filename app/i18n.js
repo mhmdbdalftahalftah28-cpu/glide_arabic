@@ -1,5 +1,5 @@
 const korean = {
-  "Developer": "개발자",
+  Developer: "개발자",
   "Mohamed Abdo, the product developer": "모하메드 압도, 제품 개발자",
   "AI in Arabic on Facebook": "페이스북의 아랍어 AI",
   "AI in Arabic on TikTok": "틱톡의 아랍어 AI",
@@ -69,8 +69,7 @@ const korean = {
   "Glide is up to date": "Glide가 최신 버전입니다",
   "You’re running {version}. No newer compatible download is available.":
     "현재 버전은 {version}입니다. 호환되는 새 버전이 없습니다.",
-  "Glide {version} is available":
-    "Glide {version}을(를) 사용할 수 있습니다",
+  "Glide {version} is available": "Glide {version}을(를) 사용할 수 있습니다",
   "Current version {version}. Download the update now? You’ll choose when to restart.":
     "현재 버전은 {version}입니다. 지금 업데이트를 다운로드할까요? 다시 시작할 시점은 직접 정할 수 있습니다.",
   "Current version {version}. Open the release page to update this installation manually.":
@@ -663,8 +662,7 @@ const korean = {
   "Testing…": "테스트 중…",
   "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Glide.":
     "이 데스크톱에서는 앱이 단축키를 설정할 수 없습니다. 키보드 설정에서 Glide를 여는 단축키를 추가하세요.",
-  "Opens and hides Glide from any app.":
-    "어떤 앱에서든 Glide를 열고 숨깁니다.",
+  "Opens and hides Glide from any app.": "어떤 앱에서든 Glide를 열고 숨깁니다.",
   "What you can say": "말할 수 있는 명령",
   "Quick commands that skip your AI": "AI를 거치지 않는 빠른 명령",
   Instructions: "지침",
@@ -1093,7 +1091,7 @@ const korean = {
 };
 
 const simplifiedChinese = {
-  "Developer": "开发者",
+  Developer: "开发者",
   "Mohamed Abdo, the product developer": "穆罕默德·阿卜杜，产品开发者",
   "AI in Arabic on Facebook": "Facebook 上的阿拉伯语 AI",
   "AI in Arabic on TikTok": "TikTok 上的阿拉伯语 AI",
@@ -1644,8 +1642,7 @@ const simplifiedChinese = {
   "The test picture was discarded.": "测试图片已丢弃。",
   "One window only is on. Screen test skipped.":
     "已启用“仅限一个窗口”。已跳过屏幕测试。",
-  "Turn on screen access and reopen Glide.":
-    "请允许访问屏幕并重新打开 Glide。",
+  "Turn on screen access and reopen Glide.": "请允许访问屏幕并重新打开 Glide。",
   Display: "显示器",
   "Check your display selection in More.": "请在“更多”中检查选择的显示器。",
   "This desktop can’t report keyboard focus.": "此桌面无法报告键盘焦点。",
@@ -1791,8 +1788,7 @@ const simplifiedChinese = {
   "Right-click “{name}”?": "右键点按“{name}”？",
   "Glide will press {keys} in {app}.": "Glide 将在 {app} 中按下 {keys}。",
   "Glide will press {keys}.": "Glide 将按下 {keys}。",
-  "Glide will click “{name}” in {app}.":
-    "Glide 将在 {app} 中点按“{name}”。",
+  "Glide will click “{name}” in {app}.": "Glide 将在 {app} 中点按“{name}”。",
   "Glide will click “{name}”.": "Glide 将点按“{name}”。",
   "Glide can’t read what this button does. Check the picture first.":
     "Glide 无法识别这个按钮的作用。请先查看图片。",
@@ -1848,8 +1844,7 @@ const simplifiedChinese = {
   "Paused · GNOME couldn’t confirm your keyboard layout.":
     "已暂停 · GNOME 无法确认当前的键盘布局。",
 
-  "Focus a window before opening Glide.":
-    "打开 Glide 前，请先选中目标窗口。",
+  "Focus a window before opening Glide.": "打开 Glide 前，请先选中目标窗口。",
 
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，请只启用一台显示器。",
@@ -2139,7 +2134,7 @@ const simplifiedChinese = {
 };
 
 const traditionalChinese = {
-  "Developer": "開發者",
+  Developer: "開發者",
   "Mohamed Abdo, the product developer": "穆罕默德·阿卜杜，產品開發者",
   "AI in Arabic on Facebook": "Facebook 上的阿拉伯語 AI",
   "AI in Arabic on TikTok": "TikTok 上的阿拉伯語 AI",
@@ -2690,8 +2685,7 @@ const traditionalChinese = {
   "The test picture was discarded.": "測試圖片已捨棄。",
   "One window only is on. Screen test skipped.":
     "已開啟「僅限一個視窗」。已略過螢幕測試。",
-  "Turn on screen access and reopen Glide.":
-    "請允許存取螢幕並重新開啟 Glide。",
+  "Turn on screen access and reopen Glide.": "請允許存取螢幕並重新開啟 Glide。",
   Display: "顯示器",
   "Check your display selection in More.": "請在「更多」中檢查選取的顯示器。",
   "This desktop can’t report keyboard focus.": "此桌面無法回報鍵盤焦點。",
@@ -2739,8 +2733,7 @@ const traditionalChinese = {
   "Testing…": "正在測試…",
   "Your desktop doesn’t let apps set this. Add a shortcut in its keyboard settings that opens Glide.":
     "你的桌面不允許應用程式設定快速鍵。請在鍵盤設定中加入開啟 Glide 的快速鍵。",
-  "Opens and hides Glide from any app.":
-    "在任何應用程式中開啟或隱藏 Glide。",
+  "Opens and hides Glide from any app.": "在任何應用程式中開啟或隱藏 Glide。",
   "What you can say": "你可以說什麼",
   "Quick commands that skip your AI": "不需 AI 的快速指令",
   Instructions: "指示",
@@ -2895,8 +2888,7 @@ const traditionalChinese = {
   "Paused · GNOME couldn’t confirm your keyboard layout.":
     "已暫停 · GNOME 無法確認目前的鍵盤配置。",
 
-  "Focus a window before opening Glide.":
-    "開啟 Glide 前，請先選取目標視窗。",
+  "Focus a window before opening Glide.": "開啟 Glide 前，請先選取目標視窗。",
 
   "Use one active display on niri or Sway.":
     "在 niri 或 Sway 中，請只啟用一台顯示器。",
@@ -3190,7 +3182,7 @@ const traditionalChinese = {
 // command words, key names and product or model names are preserved exactly
 // as in the English source.
 const arabic = {
-  "Developer": "المطور",
+  Developer: "المطور",
   "Mohamed Abdo, the product developer": "محمد عبدو، مطوّر المنتج",
   "AI in Arabic on Facebook": "الذكاء الاصطناعي بالعربي على فيسبوك",
   "AI in Arabic on TikTok": "الذكاء الاصطناعي بالعربي على تيك توك",
@@ -3931,8 +3923,7 @@ const arabic = {
   "Right-click “{name}”?": "النقر بالزر الأيمن على “{name}”؟",
   "Glide will press {keys} in {app}.": "سيضغط Glide {keys} في {app}.",
   "Glide will press {keys}.": "سيضغط Glide {keys}.",
-  "Glide will click “{name}” in {app}.":
-    "سينقر Glide على “{name}” في {app}.",
+  "Glide will click “{name}” in {app}.": "سينقر Glide على “{name}” في {app}.",
   "Glide will click “{name}”.": "سينقر Glide على “{name}”.",
   "Glide can’t read what this button does. Check the picture first.":
     "لا يستطيع Glide قراءة وظيفة هذا الزر. تحقق من الصورة أولًا.",
@@ -4076,8 +4067,7 @@ const arabic = {
   Listening: "يستمع",
   Working: "يعمل",
   "Quit Glide": "إنهاء Glide",
-  "Glide · Sharing screen and microphone":
-    "Glide · مشاركة الشاشة والميكروفون",
+  "Glide · Sharing screen and microphone": "Glide · مشاركة الشاشة والميكروفون",
   "Glide · Listening": "Glide · يستمع",
   "Glide · Working": "Glide · يعمل",
   "Listening…": "جارٍ الاستماع…",

@@ -466,7 +466,6 @@ test("the Linux voice setup link opens the Whisper instructions", async () => {
   assert.equal(context.link.textContent, "Open the guide");
   await context.link.onclick();
   assert.deepEqual(requests, [["getKey", "voiceGuide"]]);
-
 });
 
 test("Linux setup offers the mic only after a local health check, without starting it", async () => {
@@ -802,9 +801,7 @@ test("with no free shortcut, setup names the menu bar on a Mac", () => {
     assert.equal(context.heading, "Glide is ready", platform);
     assert(
       live.textContent.startsWith(
-        "Glide is ready. Open it from the " +
-          place +
-          " whenever you need it.",
+        "Glide is ready. Open it from the " + place + " whenever you need it.",
       ),
       platform + ": " + live.textContent,
     );

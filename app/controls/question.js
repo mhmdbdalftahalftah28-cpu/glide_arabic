@@ -73,9 +73,7 @@ function question(
   let no = "Cancel";
   const pressing = () =>
     tr(
-      where
-        ? "Glide will press {keys} in {app}."
-        : "Glide will press {keys}.",
+      where ? "Glide will press {keys} in {app}." : "Glide will press {keys}.",
       {
         keys: keyNames(step.text, platform),
         app: where,
